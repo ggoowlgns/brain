@@ -1,0 +1,10 @@
+# Ignore large binary files
+**/.otel/bin/*
+**/.otel/downloads/*
+**/*.tar.gz
+**/*.zip
+
+# Ignore build artifacts
+**/node_modules/
+**/dist/
+**/build/
